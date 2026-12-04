@@ -1,16 +1,14 @@
 ---
 name: benchmark
-description: >
-  Performance regression detection. Captures TTFB, FCP, LCP, bundle sizes,
-  request counts. Regression thresholds: timing >50% or >500ms. Baseline
-  comparison, trend tracking, budget compliance scorecard.
+description: 'Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: benchmark/SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: benchmark/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---

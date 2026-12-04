@@ -1,15 +1,15 @@
 ---
 name: GStack
-description: Engineering company powered by gstack workflow skills — distinct cognitive modes for product vision, design critique, technical planning, security auditing, code review, shipping, deployment, and QA
+description: Engineering company powered by gstack workflow skills — distinct cognitive modes for product vision, design critique, technical planning, developer-experience review, code review, shipping, deployment, and QA
 slug: gstack
 schema: agentcompanies/v1
-version: 1.0.0
+version: 2.0.0
 license: MIT
 authors:
   - name: Dotta
   - name: Garry Tan
 goals:
-  - Ship software through explicit cognitive modes — founder taste, design critique, engineering rigor, security auditing, paranoid review, fast execution, deployment verification, and systematic QA
+  - Ship software through explicit cognitive modes — founder taste, design critique, engineering rigor, paranoid review, fast execution, deployment verification, and systematic QA
   - Move ideas through a pipeline where each stage has a dedicated specialist
   - Provide safety guardrails, performance benchmarking, and cross-model verification
 ---
@@ -25,5 +25,7 @@ GStack is an engineering company built around Garry Tan's gstack workflow skills
 The philosophy: planning is not review, review is not shipping, founder taste is not engineering rigor. Each agent is a specialist you summon for the right job.
 
 ---
+
+Skills track [gstack](https://github.com/garrytan/gstack/tree/main) `main` (pinned to v1.107.0.0, commit 92d64a9; Paperclip shows an update when `main` moves). Requires gstack installed on the agent host (`git clone https://github.com/garrytan/gstack ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup`) — the skills call its `bin/` helpers and browser.
 
 Generated from [gstack](https://github.com/garrytan/gstack/tree/main) with the company-creator skill from [Paperclip](https://github.com/paperclipai/paperclip)

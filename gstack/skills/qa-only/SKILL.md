@@ -1,16 +1,14 @@
 ---
 name: qa-only
-description: >
-  Report-only QA — same browser-based testing as qa but documents bugs with
-  screenshots and repro steps only, no code changes. Health score formula
-  weighted across 8 categories. Outputs to .gstack/qa-reports/.
+description: 'Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: qa-only/SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: qa-only/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---
