@@ -43,6 +43,7 @@
 | digital-twin | Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. | [github](https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md) |
 | document-release | Release documentation audit. Use for: update docs after ship, document what changed. | [github](https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md) |
 | freeze | Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. | [github](https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md) |
+| gstack-ship | Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. | [github](https://github.com/garrytan/gstack/blob/main/ship/SKILL.md) |
 | gstack-upgrade | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. | [github](https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md) |
 | guard | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. | [github](https://github.com/garrytan/gstack/blob/main/guard/SKILL.md) |
 | health | Code quality dashboard. Use for: code health check, quality dashboard. | [github](https://github.com/garrytan/gstack/blob/main/health/SKILL.md) |
@@ -59,7 +60,6 @@
 | review | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. | [github](https://github.com/garrytan/gstack/blob/main/review/SKILL.md) |
 | setup-browser-cookies | Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login to test site. | [github](https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md) |
 | setup-deploy | Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. | [github](https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md) |
-| ship | Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. | [github](https://github.com/garrytan/gstack/blob/main/ship/SKILL.md) |
 | spec | Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. | [github](https://github.com/garrytan/gstack/blob/main/spec/SKILL.md) |
 | test-audit | Find low-value or duplicate tests and the test-only code they keep alive. Use for: audit the test suite, find low-value tests. | [github](https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md) |
 | unfreeze | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. | [github](https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md) |
@@ -73,7 +73,7 @@ git clone --depth 1 https://github.com/garrytan/gstack ~/.claude/skills/gstack
 cd ~/.claude/skills/gstack && ./setup
 ```
 
-Changes vs the March 2026 package: `cso` and `investigate` removed (upstream deleted them — a plain prompt beat both, see [cut-skills](https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md)); added `spec`, `plan-devex-review`, `health`, `test-audit`, `deslop-shared-libs`, `modernize`, `build-check`, `devex-review`, `digital-twin`; `browse` now points at `browse/SKILL.md` (root `SKILL.md` is the gstack router now).
+Changes vs the March 2026 package: `cso` and `investigate` removed (upstream deleted them — a plain prompt beat both, see [cut-skills](https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md)); added `spec`, `plan-devex-review`, `health`, `test-audit`, `deslop-shared-libs`, `modernize`, `build-check`, `devex-review`, `digital-twin`; `ship` renamed to `gstack-ship` (its upstream name; the router calls `/gstack-ship`); `browse` now points at `browse/SKILL.md` (root `SKILL.md` is the gstack router now).
 
 ## Getting Started
 

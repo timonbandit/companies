@@ -3,7 +3,7 @@ name: Release Engineer
 title: Release Engineer
 reportsTo: cto
 skills:
-- ship
+- gstack-ship
 - land-and-deploy
 - document-release
 - setup-deploy
