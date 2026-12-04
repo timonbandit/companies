@@ -1,17 +1,14 @@
 ---
 name: browse
-description: >
-  Headless Chromium CLI for QA testing and site dogfooding. 100-200ms per
-  command after startup. Persistent state with cookies, tabs, sessions.
-  Snapshot system with element refs. Navigate, interact, verify page state,
-  take screenshots, check responsive layouts, test forms, handle dialogs.
+description: 'Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: browse/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---

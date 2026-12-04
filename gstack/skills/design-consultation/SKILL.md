@@ -1,16 +1,14 @@
 ---
 name: design-consultation
-description: >
-  Build a complete design system from scratch. Competitive research via web
-  search and browse. SAFE/RISK breakdown of choices. Self-contained HTML
-  preview page. Outputs DESIGN.md as project design source of truth.
+description: 'Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: design-consultation/SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: design-consultation/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---

@@ -1,16 +1,14 @@
 ---
 name: setup-browser-cookies
-description: >
-  Import cookies from your real browser (Comet, Chrome, Arc, Brave, Edge) into
-  the headless browse session for testing authenticated pages. Interactive
-  picker UI or direct domain import. macOS Keychain integration.
+description: 'Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login to test site. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: setup-browser-cookies/SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: setup-browser-cookies/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---

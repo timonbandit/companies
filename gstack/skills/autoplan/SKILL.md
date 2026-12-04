@@ -1,18 +1,14 @@
 ---
 name: autoplan
-description: >
-  Fully automated review pipeline: CEO, Design, and Eng reviews with
-  auto-decisions using 6 principles (completeness, boil lakes, pragmatic,
-  DRY, explicit over clever, bias toward action). Only pauses for premise
-  confirmation. Classifies decisions as Mechanical (silent) or Taste
-  (surfaced at final gate).
+description: 'Auto-review pipeline: runs CEO, design, eng and DX reviews in order, auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)'
 metadata:
   sources:
-    - kind: github-file
-      repo: garrytan/gstack
-      path: autoplan/SKILL.md
-      commit: f4bbfaa5bdfd2d6ce59541c2145432febde57fed
-      attribution: Garry Tan
-      license: MIT
-      usage: referenced
+  - kind: github-file
+    repo: garrytan/gstack
+    path: autoplan/SKILL.md
+    commit: 92d64a9e1135afac4ea2e9688a3d074e2de3dec6
+    attribution: Garry Tan
+    license: MIT
+    usage: referenced
+    trackingRef: main
 ---
